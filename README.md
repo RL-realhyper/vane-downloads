@@ -7,20 +7,24 @@
 <p align="center">
   The place to get <b>Luma</b> and <b>Void</b>.<br>
   <a href="https://vanelabs.pages.dev">Website</a> ·
-  <a href="https://vanelabs.pages.dev/chat">Open Luma</a> ·
+  <a href="https://askluma.pages.dev/chat">Open Luma</a> ·
   <a href="https://vanelabs.pages.dev/join">Make an account</a> ·
-  <a href="https://github.com/RL-realhyper/vane-downloads/releases">Releases</a> ·
   <a href="https://github.com/RL-realhyper/vane-downloads/issues">Report a problem</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/RL-realhyper/vane-downloads/raw/main/windows/Luma.exe"><b>Download Luma for Windows</b></a>
+</p>
+
 > [!NOTE]
-> **There's nothing to download yet.** The apps are still being made. Luma already works in your browser, on a computer and on a phone.
+> Luma for Windows is here. Void and the phone apps are still being made. Luma also works in your browser, on a computer and on a phone.
 
 ## Contents
 
 - [What's here](#whats-here)
 - [Downloads](#downloads)
 - [Luma](#luma)
+  - [Luma for Windows](#luma-for-windows)
   - [What it can do](#what-it-can-do)
   - [With and without an account](#with-and-without-an-account)
   - [The models](#the-models)
@@ -43,7 +47,7 @@ Vane Labs is a small studio making a browser, an AI and a coding agent. All of i
 
 | | What it is | Where it stands |
 |---|---|---|
-| **Luma** | An AI you can just ask | Works at [vanelabs.pages.dev](https://vanelabs.pages.dev/luma). Desktop and phone apps are being made |
+| **Luma** | An AI you can just ask | Works at [askluma.pages.dev](https://askluma.pages.dev) and on Windows. The phone app is being made |
 | **Void** | A coding agent for your own computer | Being made |
 | **Kite** | A private browser that's nice to look at | Being made. It has [its own site](https://getkite.pages.dev) |
 
@@ -53,10 +57,10 @@ This page only holds the finished apps, so you won't find their code here.
 
 | App | Windows | macOS | Linux | Android | iPhone |
 |---|:---:|:---:|:---:|:---:|:---:|
-| **Luma** | Not yet | Not yet | Not yet | Not yet | [Use the website](https://vanelabs.pages.dev/chat) |
+| **Luma** | [Luma.exe](https://github.com/RL-realhyper/vane-downloads/raw/main/windows/Luma.exe) | Not yet | Not yet | Not yet | [Use the website](https://askluma.pages.dev/chat) |
 | **Void** | Not yet | Not yet | Not yet | | |
 
-When an app is ready, it shows up under [Releases](https://github.com/RL-realhyper/vane-downloads/releases), and this table links to it.
+When another app is ready, this table links to it.
 
 Want to know when that happens? Press **Watch** at the top of this page, then **Custom**, and tick **Releases**.
 
@@ -68,9 +72,21 @@ Want to know when that happens? Press **Watch** at the top of this page, then **
 
 Luma is an AI you can just ask. It's free, it works in many languages, and your saved chats are locked with a key only you have.
 
-You don't need to install anything. Open [vanelabs.pages.dev/chat](https://vanelabs.pages.dev/chat) and start typing.
+You don't need to install anything. Open [askluma.pages.dev/chat](https://askluma.pages.dev/chat) and start typing.
 
 <br clear="left">
+
+### Luma for Windows
+
+<p align="center"><img src="pictures/luma-windows.jpg" alt="Luma for Windows with the chat on the left and a web page about the Moon next to it" width="820"></p>
+
+- **Its own window**, next to your other programs
+- **Lumi on your desktop.** Drag Lumi anywhere, or click to open Luma
+- **Ctrl + Shift + Space** opens Luma from anywhere
+- **A built-in browser** next to your chat, for links and for the pages Luma makes for you
+- **Logging in is one click:** your own browser opens, you say yes, and you're in
+- **Starts with your computer**, if you want
+- **Small:** one file of a few MB. You need Windows 10 or 11
 
 ### What it can do
 
@@ -79,10 +95,16 @@ You don't need to install anything. Open [vanelabs.pages.dev/chat](https://vanel
 - **Answer questions** and explain things in simple words
 - **Write with you:** messages, stories, plans, lists
 - **Look at pictures** and tell you what's in them
-- **Read files:** text and code, up to about 24 thousand letters at a time
+- **Read files:** PDFs, text and code
+- **Look things up online** by itself, and show you the sources
+- **Make things:** documents, slides, tables, drawings and web pages. You find them back in your library
+- **Run code** in a locked box, without internet or your files
+- **Work on a schedule,** like the news every morning at 8
+- **Use plugins** from Hugging Face, Cloudflare, MDN, Svelte and others, and skills you write yourself
 - **Help with code**, with a copy button on every piece
 - **Think longer** about hard questions, and show you how it got there
 - **Keep going while you type:** new messages wait in a list. You can change, move or remove them
+- **Never lose the thread:** in a long chat, Luma sums up the beginning by itself
 - **Remember how you like it:** pick the language it answers in, and tell it about yourself
 - **Find old chats** with search, and star the ones you need
 - **Private chats** that are never saved
@@ -95,7 +117,7 @@ You don't need to install anything. Open [vanelabs.pages.dev/chat](https://vanel
 | | Without | With a free account |
 |---|:---:|:---:|
 | Chat and start new chats | Yes | Yes |
-| More messages every day | | Yes |
+| More messages | | Yes |
 | Saved chats, on every device | | Yes |
 | Pictures and files | | Yes |
 | Choose the model, think longer | | Yes |
@@ -106,17 +128,17 @@ You don't need to install anything. Open [vanelabs.pages.dev/chat](https://vanel
 | Name | What it's for | Built on |
 |---|---|---|
 | **Prism Nano** | The one you normally talk to. Clever for its size, and it can see pictures | Gemma 4 26B by Google |
-| **Prism Instant** | Tiny and quick. It takes over when Prism Nano needs a rest | Granite 4.0 H Micro by IBM |
+| **Prism Instant** | Quick. It takes over when Prism Nano needs a rest | GLM 4.7 Flash by Z.ai |
 
-They run on Cloudflare's servers. Google, IBM and Cloudflare aren't partners of ours and haven't endorsed Luma.
+They run on Cloudflare's servers. Google, Z.ai and Cloudflare aren't partners of ours and haven't endorsed Luma.
 
-Luma is free, so it has limits. There's a number of messages a day for each person, and a limit for everyone together. When that's used up, Luma takes a break until 01:00 CET.
+Luma is free, so it has limits. You get a number of messages every 3 hours, and Luma tells you when they're almost used up. There's also a limit for everyone together each day. When that's used up, Luma takes a break until 01:00 CET.
 
 ### What it can't do
 
 - It gets things wrong, even when it sounds sure. Check anything important.
-- It can't look things up online, so it may not know about recent news.
-- It can't make pictures.
+- It doesn't always find the newest or the best source. Open the sources to be sure.
+- It can draw simple pictures, but it can't make photos.
 - It's smaller than the giants the big companies run. On the hardest problems, you'll notice.
 
 ## Void
@@ -186,21 +208,28 @@ The whole text is on our [terms and privacy page](https://vanelabs.pages.dev/ter
 
 ## Installing
 
-The full steps come with the first release. What we can already tell you:
+**Luma on Windows**
+
+1. Download [Luma.exe](https://github.com/RL-realhyper/vane-downloads/raw/main/windows/Luma.exe).
+2. Open it. Windows may say *Windows protected your PC*. That's because we don't pay for a certificate. Check your download first, as explained below, then press *More info* and *Run anyway*.
+3. That's all. Luma is now in your Start menu, and you can throw the downloaded file away.
+
+A new version? Do the same again. To remove Luma, go to *Settings > Apps > Installed apps*. That also removes what it saved on your computer.
+
+**Good to know**
 
 - **Everything will be free.** If someone asks you to pay for Luma or Void, it isn't us.
-- **Windows and macOS may warn you** the first time you open an app. That's because we don't pay for their certificates. Check your download first, as explained below.
-- **On an iPhone**, open [Luma](https://vanelabs.pages.dev/chat) in Safari, press Share and choose *Add to Home Screen*. It then opens like an app.
+- **On an iPhone**, open [Luma](https://askluma.pages.dev/chat) in Safari, press Share and choose *Add to Home Screen*. It then opens like an app.
 - **Void needs a computer that can run a model.** We test it on a PC with 16 GB of memory and an 8 GB graphics card.
 
 ## Is my download real?
 
-Only trust downloads from this page or from [vanelabs.pages.dev](https://vanelabs.pages.dev).
+Only trust downloads from this page, [vanelabs.pages.dev](https://vanelabs.pages.dev) or [askluma.pages.dev](https://askluma.pages.dev).
 
-Every release will come with a list of checksums: a long code for each file that changes if even one letter in the file does. To check yours on Windows, open PowerShell in your downloads folder and run this with your file's name:
+Every app comes with a checksum: a long code that changes if even one letter in the file does. The one for Windows is in [SHA256SUMS.txt](windows/SHA256SUMS.txt). To check yours on Windows, open PowerShell in your downloads folder and run this with your file's name:
 
 ```powershell
-Get-FileHash .\the-file-you-downloaded.exe
+Get-FileHash .\Luma.exe
 ```
 
 On macOS or Linux:
@@ -209,14 +238,14 @@ On macOS or Linux:
 shasum -a 256 the-file-you-downloaded
 ```
 
-If the code matches the one in the release, your file is exactly the one we made.
+If the code matches ours, your file is exactly the one we made.
 
 ## Questions
 
 <details>
 <summary><b>Is it really free?</b></summary>
 <br>
-Yes. There's nothing to buy, and no ads. That's also why there are daily limits.
+Yes. There's nothing to buy, and no ads. That's also why there are limits.
 </details>
 
 <details>
@@ -250,7 +279,7 @@ Not here. This page is only for the finished apps.
 </details>
 
 <details>
-<summary><b>When do the apps come out?</b></summary>
+<summary><b>When do the other apps come out?</b></summary>
 <br>
 When they're good enough. We'd rather not promise a date and miss it.
 </details>
