@@ -62,7 +62,6 @@ This page only holds the finished apps, so you won't find their code here.
 
 When another app is ready, this table links to it.
 
-Want to know when that happens? Press **Watch** at the top of this page, then **Custom**, and tick **Releases**.
 
 ## Luma
 
