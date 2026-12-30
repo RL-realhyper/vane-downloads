@@ -13,18 +13,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RL-realhyper/vane-downloads/raw/main/windows/Luma.exe"><b>Download Luma for Windows</b></a>
+  <a href="https://askluma.pages.dev/get"><b>Download Luma for Windows, macOS or Linux</b></a>
 </p>
 
 > [!NOTE]
-> Luma for Windows is here. Void and the phone apps are still being made. Luma also works in your browser, on a computer and on a phone.
+> Luma is here for Windows, macOS and Linux. Void and the phone apps are still being made. Luma also works in your browser, on a computer and on a phone.
 
 ## Contents
 
 - [What's here](#whats-here)
 - [Downloads](#downloads)
 - [Luma](#luma)
-  - [Luma for Windows](#luma-for-windows)
+  - [Luma on your computer](#luma-on-your-computer)
   - [What it can do](#what-it-can-do)
   - [With and without an account](#with-and-without-an-account)
   - [The models](#the-models)
@@ -47,7 +47,7 @@ Vane Labs is a small studio making a browser, an AI and a coding agent. All of i
 
 | | What it is | Where it stands |
 |---|---|---|
-| **Luma** | An AI you can just ask | Works at [askluma.pages.dev](https://askluma.pages.dev) and on Windows. The phone app is being made |
+| **Luma** | An AI you can just ask | Works at [askluma.pages.dev](https://askluma.pages.dev) and on Windows, macOS and Linux. The phone app is being made |
 | **Void** | A coding agent for your own computer | Being made |
 | **Kite** | A private browser that's nice to look at | Being made. It has [its own site](https://getkite.pages.dev) |
 
@@ -55,13 +55,21 @@ This page only holds the finished apps, so you won't find their code here.
 
 ## Downloads
 
-| App | Windows | macOS | Linux | Android | iPhone |
-|---|:---:|:---:|:---:|:---:|:---:|
-| **Luma** | [Luma.exe](https://github.com/RL-realhyper/vane-downloads/raw/main/windows/Luma.exe) | Not yet | Not yet | Not yet | [Use the website](https://askluma.pages.dev/chat) |
-| **Void** | Not yet | Not yet | Not yet | | |
+**Luma 1.1.0**
 
-When another app is ready, this table links to it.
+| Your computer | Download |
+|---|---|
+| **Windows 10 and 11** (most computers) | [Luma-Setup-x64.exe](https://github.com/RL-realhyper/vane-downloads/raw/main/windows/Luma-Setup-x64.exe) |
+| **Windows on ARM**, like Snapdragon | [Luma-Setup-arm64.exe](https://github.com/RL-realhyper/vane-downloads/raw/main/windows/Luma-Setup-arm64.exe) |
+| **macOS 11 or newer**, Apple chip and Intel | [Luma.dmg](https://github.com/RL-realhyper/vane-downloads/raw/main/macos/Luma.dmg) |
+| **Ubuntu, Debian, Mint** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-x86_64.deb) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-arm64.deb) |
+| **Fedora** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-x86_64.rpm) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-arm64.rpm) |
+| **Other Linux** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-x86_64.tar.gz) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-arm64.tar.gz) |
+| **iPhone and Android** | [Use the website](https://askluma.pages.dev/chat) |
 
+Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right one for you.
+
+Void isn't out yet. When it's ready, you'll find it here.
 
 ## Luma
 
@@ -75,7 +83,7 @@ You don't need to install anything. Open [askluma.pages.dev/chat](https://asklum
 
 <br clear="left">
 
-### Luma for Windows
+### Luma on your computer
 
 <p align="center"><img src="pictures/luma-windows.jpg" alt="Luma for Windows with the chat on the left and a web page about the Moon next to it" width="820"></p>
 
@@ -85,7 +93,8 @@ You don't need to install anything. Open [askluma.pages.dev/chat](https://asklum
 - **A built-in browser** next to your chat, for links and for the pages Luma makes for you
 - **Logging in is one click:** your own browser opens, you say yes, and you're in
 - **Starts with your computer**, if you want
-- **Small:** one file of a few MB. You need Windows 10 or 11
+- **Updates by itself:** Luma tells you when there's a new version, and you press one button. Every update is signed, so nobody else can send you one
+- **Small:** a few MB
 
 ### What it can do
 
@@ -144,7 +153,7 @@ Luma is free, so it has limits. You get a number of messages every 3 hours, and 
 
 <p align="center"><img src="pictures/void.jpg" alt="Void finds a bug, shows the change, asks first and runs the tests" width="820"></p>
 
-Void is a coding agent for your terminal. You say what you want, and it reads your project, makes the change and tests it. It runs with a model on your own computer, so your code stays there.
+Void is a coding agent for your terminal. You say what you want, and it reads your project, makes the change and tests it. It runs with a model on your own computer, so the model never sends your code anywhere.
 
 It isn't out yet. This is how the version we use ourselves works.
 
@@ -156,7 +165,20 @@ It isn't out yet. This is how the version we use ourselves works.
 4. Void reads what it needs, shows you each change and asks first.
 5. It runs your tests and tells you honestly how it went.
 
-Changed your mind? Type `/undo`, and it takes back its last change.
+Press **Esc** to stop it at any moment. You can keep typing while it works: your message waits its turn.
+
+Type `/` to see everything it can do. A few examples:
+
+| Type | What happens |
+|---|---|
+| `/plan` | Void looks first, makes a plan and asks you before it starts |
+| `/undo`, `/redo`, `/rewind` | Take changes back, or go back to an earlier message |
+| `/until npm test` | It keeps going until that command passes |
+| `/freeze` | Lock a file, so Void leaves it alone |
+| `/review` | It looks for mistakes in your changes |
+| `/resume` | Pick up an earlier job where you left it |
+
+Void looks things up online when it isn't sure. It's told never to put your code in a search, and it asks before it opens an address that neither you nor a search gave it.
 
 ### You decide what it may do
 
@@ -207,13 +229,35 @@ The whole text is on our [terms and privacy page](https://vanelabs.pages.dev/ter
 
 ## Installing
 
-**Luma on Windows**
+**Windows**
 
-1. Download [Luma.exe](https://github.com/RL-realhyper/vane-downloads/raw/main/windows/Luma.exe).
-2. Open it. Windows may say *Windows protected your PC*. That's because we don't pay for a certificate. Check your download first, as explained below, then press *More info* and *Run anyway*.
-3. That's all. Luma is now in your Start menu, and you can throw the downloaded file away.
+1. Download the setup and open it. Windows may say *Windows protected your PC*. That's because we don't pay for a certificate. Check your download first, as explained below, then press *More info* and *Run anyway*.
+2. Press *Install*. Luma is now in your Start menu, and you can throw the setup away.
 
-A new version? Do the same again. To remove Luma, go to *Settings > Apps > Installed apps*. That also removes what it saved on your computer.
+Open the setup again to repair, modify or uninstall Luma. *Settings > Apps > Installed apps* works too.
+
+**macOS**
+
+1. Open *Luma.dmg* and drag Luma into *Applications*.
+2. The first time, macOS says it can't check Luma, because we don't pay Apple for a certificate. Go to *System Settings > Privacy & Security* and press *Open Anyway*.
+
+To remove Luma, drag it to the Trash.
+
+**Linux**
+
+On Ubuntu, Debian or Mint, open the `.deb` file, or run this in your downloads folder:
+
+```sh
+sudo apt install ./luma-x86_64.deb
+```
+
+On Fedora:
+
+```sh
+sudo dnf install ./luma-x86_64.rpm
+```
+
+On anything else, unpack the `.tar.gz` and run `./install.sh` inside it. It needs WebKitGTK 4.1, and tells you if something is missing. `./install.sh --remove` takes Luma away again.
 
 **Good to know**
 
@@ -225,10 +269,10 @@ A new version? Do the same again. To remove Luma, go to *Settings > Apps > Insta
 
 Only trust downloads from this page, [vanelabs.pages.dev](https://vanelabs.pages.dev) or [askluma.pages.dev](https://askluma.pages.dev).
 
-Every app comes with a checksum: a long code that changes if even one letter in the file does. The one for Windows is in [SHA256SUMS.txt](windows/SHA256SUMS.txt). To check yours on Windows, open PowerShell in your downloads folder and run this with your file's name:
+Every app comes with a checksum: a long code that changes if even one letter in the file does. They're all in [SHA256SUMS.txt](SHA256SUMS.txt). To check yours on Windows, open PowerShell in your downloads folder and run this with your file's name:
 
 ```powershell
-Get-FileHash .\Luma.exe
+Get-FileHash .\Luma-Setup-x64.exe
 ```
 
 On macOS or Linux:
