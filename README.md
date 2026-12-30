@@ -1,2 +1,273 @@
-# vane-downloads
-Downloads for Luma and Void, by Vane Labs
+<p align="center">
+  <a href="https://vanelabs.pages.dev"><img src="pictures/vane-labs.jpg" alt="The Vane Labs website: Computers should be on your side." width="860"></a>
+</p>
+
+<h1 align="center">Vane Labs downloads</h1>
+
+<p align="center">
+  The place to get <b>Luma</b> and <b>Void</b>.<br>
+  <a href="https://vanelabs.pages.dev">Website</a> ·
+  <a href="https://vanelabs.pages.dev/chat">Open Luma</a> ·
+  <a href="https://vanelabs.pages.dev/join">Make an account</a> ·
+  <a href="https://github.com/RL-realhyper/vane-downloads/releases">Releases</a> ·
+  <a href="https://github.com/RL-realhyper/vane-downloads/issues">Report a problem</a>
+</p>
+
+> [!NOTE]
+> **There's nothing to download yet.** The apps are still being made. Luma already works in your browser, on a computer and on a phone.
+
+## Contents
+
+- [What's here](#whats-here)
+- [Downloads](#downloads)
+- [Luma](#luma)
+  - [What it can do](#what-it-can-do)
+  - [With and without an account](#with-and-without-an-account)
+  - [The models](#the-models)
+  - [What it can't do](#what-it-cant-do)
+- [Void](#void)
+  - [How it works](#how-it-works)
+  - [You decide what it may do](#you-decide-what-it-may-do)
+  - [It checks its own work](#it-checks-its-own-work)
+- [Your Vane account](#your-vane-account)
+- [Your privacy](#your-privacy)
+- [Installing](#installing)
+- [Is my download real?](#is-my-download-real)
+- [Questions](#questions)
+- [Problems and ideas](#problems-and-ideas)
+- [Good to know](#good-to-know)
+
+## What's here
+
+Vane Labs is a small studio making a browser, an AI and a coding agent. All of it is free.
+
+| | What it is | Where it stands |
+|---|---|---|
+| **Luma** | An AI you can just ask | Works at [vanelabs.pages.dev](https://vanelabs.pages.dev/luma). Desktop and phone apps are being made |
+| **Void** | A coding agent for your own computer | Being made |
+| **Kite** | A private browser that's nice to look at | Being made. It has [its own site](https://getkite.pages.dev) |
+
+This page only holds the finished apps, so you won't find their code here.
+
+## Downloads
+
+| App | Windows | macOS | Linux | Android | iPhone |
+|---|:---:|:---:|:---:|:---:|:---:|
+| **Luma** | Not yet | Not yet | Not yet | Not yet | [Use the website](https://vanelabs.pages.dev/chat) |
+| **Void** | Not yet | Not yet | Not yet | | |
+
+When an app is ready, it shows up under [Releases](https://github.com/RL-realhyper/vane-downloads/releases), and this table links to it.
+
+Want to know when that happens? Press **Watch** at the top of this page, then **Custom**, and tick **Releases**.
+
+## Luma
+
+<p align="center"><img src="pictures/luma.jpg" alt="Luma's page: Ask anything. Keep it yours." width="820"></p>
+
+<img src="pictures/luma-logo.svg" alt="" width="56" align="left">
+
+Luma is an AI you can just ask. It's free, it works in many languages, and your saved chats are locked with a key only you have.
+
+You don't need to install anything. Open [vanelabs.pages.dev/chat](https://vanelabs.pages.dev/chat) and start typing.
+
+<br clear="left">
+
+### What it can do
+
+<p align="center"><img src="pictures/chat.jpg" alt="Luma answers a question about a picture and a note at the same time" width="820"></p>
+
+- **Answer questions** and explain things in simple words
+- **Write with you:** messages, stories, plans, lists
+- **Look at pictures** and tell you what's in them
+- **Read files:** text and code, up to about 24 thousand letters at a time
+- **Help with code**, with a copy button on every piece
+- **Think longer** about hard questions, and show you how it got there
+- **Keep going while you type:** new messages wait in a list. You can change, move or remove them
+- **Remember how you like it:** pick the language it answers in, and tell it about yourself
+- **Find old chats** with search, and star the ones you need
+- **Private chats** that are never saved
+- **Share a chat** with a link
+
+<p align="center"><img src="pictures/share.jpg" alt="Sharing a chat: the key is inside the link, so we can't read it" width="820"></p>
+
+### With and without an account
+
+| | Without | With a free account |
+|---|:---:|:---:|
+| Chat and start new chats | Yes | Yes |
+| More messages every day | | Yes |
+| Saved chats, on every device | | Yes |
+| Pictures and files | | Yes |
+| Choose the model, think longer | | Yes |
+| Share chats, search, settings | | Yes |
+
+### The models
+
+| Name | What it's for | Built on |
+|---|---|---|
+| **Prism Nano** | The one you normally talk to. Clever for its size, and it can see pictures | Gemma 4 26B by Google |
+| **Prism Instant** | Tiny and quick. It takes over when Prism Nano needs a rest | Granite 4.0 H Micro by IBM |
+
+They run on Cloudflare's servers. Google, IBM and Cloudflare aren't partners of ours and haven't endorsed Luma.
+
+Luma is free, so it has limits. There's a number of messages a day for each person, and a limit for everyone together. When that's used up, Luma takes a break until 01:00 CET.
+
+### What it can't do
+
+- It gets things wrong, even when it sounds sure. Check anything important.
+- It can't look things up online, so it may not know about recent news.
+- It can't make pictures.
+- It's smaller than the giants the big companies run. On the hardest problems, you'll notice.
+
+## Void
+
+<p align="center"><img src="pictures/void.jpg" alt="Void finds a bug, shows the change, asks first and runs the tests" width="820"></p>
+
+Void is a coding agent for your terminal. You say what you want, and it reads your project, makes the change and tests it. It runs with a model on your own computer, so your code stays there.
+
+It isn't out yet. This is how the version we use ourselves works.
+
+### How it works
+
+1. Go to your project's folder and type `void`.
+2. The first time, your browser opens so you can sign in with your Vane account.
+3. Say what you need, like *the tests fail, fix the code*.
+4. Void reads what it needs, shows you each change and asks first.
+5. It runs your tests and tells you honestly how it went.
+
+Changed your mind? Type `/undo`, and it takes back its last change.
+
+### You decide what it may do
+
+| Setting | What Void does |
+|---|---|
+| **Balanced** | Reads and runs tests by itself. Asks before it changes a file |
+| **Hands-off** | Changes files by itself too. Still asks before risky commands |
+| **Read only** | Looks, but doesn't touch |
+| **Ask first** | Asks before every change and every command |
+
+Whatever you pick:
+
+- Void stays inside the folder you opened.
+- It asks before it reads files that usually hold passwords or keys.
+- It never edits your Git history.
+- No answer is never a yes.
+
+### It checks its own work
+
+AI models sometimes say something is fixed when it isn't. So Void doesn't take the model's word for it. It runs the tests itself after a change, and every job ends with one of these:
+
+| What you see | What it means |
+|---|---|
+| **Checked** | The tests ran after the last change and passed |
+| **Not checked** | Something changed, but no test ran after it |
+| **Check failed** | The tests ran and didn't pass |
+| **Look at this one** | The tests pass, but the tests themselves were changed too |
+| **Nothing was changed** | Exactly that |
+
+## Your Vane account
+
+One free account for Luma and Void. You can make it with GitHub or Hugging Face. We never ask for a phone number.
+
+When you sign up, you get **8 recovery codes**. Keep them somewhere safe. They open your saved chats on a new device, and we can't make them again for you, because we never see them.
+
+You can also set a password, and add an authenticator app as a second lock.
+
+## Your privacy
+
+- **Saved chats are locked on your device** with AES-256, before they reach us. We store them, but we can't open them.
+- **To answer you, the model has to read your message.** That happens on Cloudflare's servers, and we don't save it.
+- **Shared chats carry their key in the link.** Anyone with the link can read the chat. We can't.
+- **Your name, handle and email are encrypted** in our database, which is in the EU.
+- **No ads and no trackers.** We count totals, like how many answers Luma gave today, but never who asked or what.
+- **Leaving is easy.** Download everything first if you like. Your account is then gone after 7 days, or after 30 days if you don't download anything. Until then you can change your mind.
+
+The whole text is on our [terms and privacy page](https://vanelabs.pages.dev/terms).
+
+## Installing
+
+The full steps come with the first release. What we can already tell you:
+
+- **Everything will be free.** If someone asks you to pay for Luma or Void, it isn't us.
+- **Windows and macOS may warn you** the first time you open an app. That's because we don't pay for their certificates. Check your download first, as explained below.
+- **On an iPhone**, open [Luma](https://vanelabs.pages.dev/chat) in Safari, press Share and choose *Add to Home Screen*. It then opens like an app.
+- **Void needs a computer that can run a model.** We test it on a PC with 16 GB of memory and an 8 GB graphics card.
+
+## Is my download real?
+
+Only trust downloads from this page or from [vanelabs.pages.dev](https://vanelabs.pages.dev).
+
+Every release will come with a list of checksums: a long code for each file that changes if even one letter in the file does. To check yours on Windows, open PowerShell in your downloads folder and run this with your file's name:
+
+```powershell
+Get-FileHash .\the-file-you-downloaded.exe
+```
+
+On macOS or Linux:
+
+```sh
+shasum -a 256 the-file-you-downloaded
+```
+
+If the code matches the one in the release, your file is exactly the one we made.
+
+## Questions
+
+<details>
+<summary><b>Is it really free?</b></summary>
+<br>
+Yes. There's nothing to buy, and no ads. That's also why there are daily limits.
+</details>
+
+<details>
+<summary><b>Do I need an account?</b></summary>
+<br>
+Not to chat with Luma. You need one for pictures, files, saved chats and the other extras, and for Void.
+</details>
+
+<details>
+<summary><b>I lost my recovery codes. What now?</b></summary>
+<br>
+If you're still signed in somewhere and know your password, open your account page and make new ones. If you've lost the codes, your password and every signed-in device, nobody can open your old chats, and that includes us.
+</details>
+
+<details>
+<summary><b>Which languages does Luma speak?</b></summary>
+<br>
+You can pick from 49 in the settings, or just write in yours. It's better at big languages than small ones. The buttons are only in English for now.
+</details>
+
+<details>
+<summary><b>Does my code leave my computer with Void?</b></summary>
+<br>
+Not unless you say so. Void uses a model on your own computer. If you point it at a model somewhere else, it makes you confirm that first.
+</details>
+
+<details>
+<summary><b>Where is the code?</b></summary>
+<br>
+Not here. This page is only for the finished apps.
+</details>
+
+<details>
+<summary><b>When do the apps come out?</b></summary>
+<br>
+When they're good enough. We'd rather not promise a date and miss it.
+</details>
+
+## Problems and ideas
+
+Something broken, confusing or missing? [Open an issue](https://github.com/RL-realhyper/vane-downloads/issues) and tell us:
+
+- what you did
+- what you expected
+- what happened instead
+- which device and browser you use
+
+Issues are public. **Never post your recovery codes, passwords or private chats there.**
+
+## Good to know
+
+Vane Labs isn't connected to Luma AI, the video company, or to the Void code editor.
+
+Luma can be wrong. Please don't rely on it alone for health, money or legal questions.
