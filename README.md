@@ -55,7 +55,7 @@ This page only holds the finished apps, so you won't find their code here.
 
 ## Downloads
 
-**Luma 1.2.0**
+**Luma 1.2.1**
 
 | Your computer | Download |
 |---|---|
@@ -68,9 +68,9 @@ This page only holds the finished apps, so you won't find their code here.
 | **Android 8 or newer** | [Luma.apk](https://github.com/RL-realhyper/vane-downloads/raw/main/android/Luma.apk) |
 | **iPhone** | [Use the website](https://askluma.pages.dev/chat) |
 
-Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right one for you.
+Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right one for you, for Luma and for Void.
 
-**Void 0.3.0**, with its own window
+**Void 0.3.1**, with its own window
 
 | Your computer | Download |
 |---|---|
@@ -81,7 +81,7 @@ Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right
 | **Fedora** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-x86_64.rpm) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-arm64.rpm) |
 | **Other Linux** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-x86_64.tar.gz) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-arm64.tar.gz) |
 
-**Void 0.3.0**, only for the terminal
+**Void 0.3.1**, only for the terminal
 
 | Your computer | Download |
 |---|---|
