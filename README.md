@@ -17,7 +17,7 @@
 </p>
 
 > [!NOTE]
-> Luma is here for Windows, macOS and Linux. Void and the phone apps are still being made. Luma also works in your browser, on a computer and on a phone.
+> Luma and Void are here for Windows, macOS and Linux. The phone apps are still being made. Luma also works in your browser, on a computer and on a phone.
 
 ## Contents
 
@@ -48,7 +48,7 @@ Vane Labs is a small studio making a browser, an AI and a coding agent. All of i
 | | What it is | Where it stands |
 |---|---|---|
 | **Luma** | An AI you can just ask | Works at [askluma.pages.dev](https://askluma.pages.dev) and on Windows, macOS and Linux. The phone app is being made |
-| **Void** | A coding agent for your own computer | Being made |
+| **Void** | A coding agent for your own computer | The first version is here |
 | **Kite** | A private browser that's nice to look at | Being made. It has [its own site](https://getkite.pages.dev) |
 
 This page only holds the finished apps, so you won't find their code here.
@@ -69,7 +69,21 @@ This page only holds the finished apps, so you won't find their code here.
 
 Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right one for you.
 
-Void isn't out yet. When it's ready, you'll find it here.
+**Void 0.2.0**
+
+| Your computer | Download |
+|---|---|
+| **Windows**, with [Scoop](https://scoop.sh) | See below |
+| **Windows** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/windows/void-x64.exe) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/windows/void-arm64.exe) |
+| **macOS** | [Apple chip](https://github.com/RL-realhyper/vane-downloads/raw/main/macos/void-arm64) · [Intel](https://github.com/RL-realhyper/vane-downloads/raw/main/macos/void-x64) |
+| **Linux** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-x86_64) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-arm64) |
+
+With Scoop on Windows, it's two lines, and `scoop update void` keeps it new:
+
+```powershell
+scoop bucket add vane https://github.com/RL-realhyper/vane-downloads
+scoop install void
+```
 
 ## Luma
 
@@ -135,12 +149,13 @@ You don't need to install anything. Open [askluma.pages.dev/chat](https://asklum
 
 | Name | What it's for | Built on |
 |---|---|---|
+| **Prism** | For hard questions. It uses your allowance faster | gpt-oss 120B by OpenAI |
 | **Prism Nano** | The one you normally talk to. Clever for its size, and it can see pictures | Gemma 4 26B by Google |
-| **Prism Instant** | Quick. It takes over when Prism Nano needs a rest | GLM 4.7 Flash by Z.ai |
+| **Luma Instant** | Quick. It takes over when your usage is full | GLM 4.7 Flash by Z.ai |
 
-They run on Cloudflare's servers. Google, Z.ai and Cloudflare aren't partners of ours and haven't endorsed Luma.
+They run on Cloudflare's servers. OpenAI, Google, Z.ai and Cloudflare aren't partners of ours and haven't endorsed Luma.
 
-Luma is free, so it has limits. You get a number of messages every 3 hours, and Luma tells you when they're almost used up. There's also a limit for everyone together each day. When that's used up, Luma takes a break until 01:00 CET.
+Luma is free, so there's a limit to what you can use every 3 hours. In the settings, *Usage* shows how much of it you've used. When it's full, Luma Instant takes over, so you can keep chatting. There's also a limit for everyone together each day. When Prism is used up for the day, Prism Nano answers, and when everything is used up, Luma takes a break until 01:00 CET.
 
 ### What it can't do
 
@@ -155,12 +170,12 @@ Luma is free, so it has limits. You get a number of messages every 3 hours, and 
 
 Void is a coding agent for your terminal. You say what you want, and it reads your project, makes the change and tests it. It runs with a model on your own computer, so the model never sends your code anywhere.
 
-It isn't out yet. This is how the version we use ourselves works.
+It's a first version, so expect rough edges. It's as clever as the model you give it: small models make mistakes, so look at what it changed.
 
 ### How it works
 
-1. Go to your project's folder and type `void`.
-2. The first time, your browser opens so you can sign in with your Vane account.
+1. Install [Ollama](https://ollama.com). It runs the models, and it's free.
+2. Go to your project's folder and type `void`. The first time, your browser opens so you can sign in with your Vane account. After that, Void shows which models fit your computer and gets the one you pick.
 3. Say what you need, like *the tests fail, fix the code*.
 4. Void reads what it needs, shows you each change and asks first.
 5. It runs your tests and tells you honestly how it went.
@@ -177,6 +192,10 @@ Type `/` to see everything it can do. A few examples:
 | `/freeze` | Lock a file, so Void leaves it alone |
 | `/review` | It looks for mistakes in your changes |
 | `/resume` | Pick up an earlier job where you left it |
+| `/explore` | See which models fit your computer, and get one |
+| `/plugins` | Turn on plugins like Context7 or MDN, or add your own MCP server |
+
+For bigger jobs, Void writes a to-do list first, works through it, and reads its own work over before it says it's done.
 
 Void looks things up online when it isn't sure. It's told never to put your code in a search, and it asks before it opens an address that neither you nor a search gave it.
 
@@ -259,9 +278,20 @@ sudo dnf install ./luma-x86_64.rpm
 
 On anything else, unpack the `.tar.gz` and run `./install.sh` inside it. It needs WebKitGTK 4.1, and tells you if something is missing. `./install.sh --remove` takes Luma away again.
 
+**Void on macOS and Linux**
+
+Put the file somewhere your terminal looks, like this for a Mac with an Apple chip:
+
+```sh
+chmod +x void-arm64
+sudo mv void-arm64 /usr/local/bin/void
+```
+
+On a Mac, also run `xattr -d com.apple.quarantine /usr/local/bin/void` once, because we don't pay Apple for a certificate. A newer version? Type `void update`.
+
 **Good to know**
 
-- **Everything will be free.** If someone asks you to pay for Luma or Void, it isn't us.
+- **Everything is free.** If someone asks you to pay for Luma or Void, it isn't us.
 - **On an iPhone**, open [Luma](https://askluma.pages.dev/chat) in Safari, press Share and choose *Add to Home Screen*. It then opens like an app.
 - **Void needs a computer that can run a model.** We test it on a PC with 16 GB of memory and an 8 GB graphics card.
 
@@ -322,7 +352,7 @@ Not here. This page is only for the finished apps.
 </details>
 
 <details>
-<summary><b>When do the other apps come out?</b></summary>
+<summary><b>When do the phone apps come out?</b></summary>
 <br>
 When they're good enough. We'd rather not promise a date and miss it.
 </details>
