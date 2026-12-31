@@ -49,7 +49,7 @@ Vane Labs is a small studio making a browser, an AI and a coding agent. All of i
 |---|---|---|
 | **Luma** | An AI you can just ask | Works at [askluma.pages.dev](https://askluma.pages.dev) and on Windows, macOS, Linux and Android |
 | **Void** | A coding agent for your own computer | Here, with its own window and in your terminal |
-| **Kite** | A private browser that's nice to look at | Being made. It has [its own site](https://getkite.pages.dev) |
+| **Kite** | A private browser that's nice to look at | Here for Windows, macOS, Linux and Android. [Get Kite](https://getkite.pages.dev/download) |
 
 This page only holds the finished apps, so you won't find their code here.
 
