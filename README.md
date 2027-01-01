@@ -55,7 +55,7 @@ This page only holds the finished apps, so you won't find their code here.
 
 ## Downloads
 
-**Luma 1.3.4**
+**Luma 1.3.3**
 
 | Your computer | Download |
 |---|---|
