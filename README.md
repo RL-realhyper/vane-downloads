@@ -55,7 +55,7 @@ This page only holds the finished apps, so you won't find their code here.
 
 ## Downloads
 
-**Luma 1.3.0**
+**Luma 1.3.2**
 
 | Your computer | Download |
 |---|---|
@@ -65,12 +65,12 @@ This page only holds the finished apps, so you won't find their code here.
 | **Ubuntu, Debian, Mint** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-x86_64.deb) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-arm64.deb) |
 | **Fedora** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-x86_64.rpm) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-arm64.rpm) |
 | **Other Linux** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-x86_64.tar.gz) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-arm64.tar.gz) |
-| **Android 6 or newer**, also Chromebooks (1.3.1) | [Luma.apk](https://github.com/RL-realhyper/vane-downloads/raw/main/android/Luma.apk) |
+| **Android 6 or newer**, also Chromebooks | [Luma.apk](https://github.com/RL-realhyper/vane-downloads/raw/main/android/Luma.apk) |
 | **iPhone** | [Use the website](https://askluma.pages.dev/chat) |
 
 Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right one for you, for Luma and for Void.
 
-**Void 0.4.0**, with its own window
+**Void 0.5.0**, with its own window
 
 | Your computer | Download |
 |---|---|
@@ -81,7 +81,7 @@ Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right
 | **Fedora** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-x86_64.rpm) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-arm64.rpm) |
 | **Other Linux** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-x86_64.tar.gz) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-arm64.tar.gz) |
 
-**Void 0.4.0**, only for the terminal
+**Void 0.5.0**, only for the terminal
 
 | Your computer | Download |
 |---|---|
@@ -116,7 +116,7 @@ You don't need to install anything. Open [askluma.pages.dev/chat](https://asklum
 - **Its own window**, next to your other programs
 - **Lumi on your desktop.** Drag Lumi anywhere, or click to open Luma
 - **Ctrl + Shift + Space** opens Luma from anywhere
-- **A built-in browser** next to your chat, for links and for the pages Luma makes for you
+- **A built-in browser** next to your chat, with tabs, stars, downloads and a start page. One button gives the page you're reading to Luma
 - **Logging in is one click:** your own browser opens, you say yes, and you're in
 - **Starts with your computer**, if you want
 - **Updates by itself:** Luma checks every hour, tells you when there's a new version, and you press one button. That works on Windows, macOS and Linux. Every update is signed, so nobody else can send you one. You can turn the checking off under Settings, About Luma
@@ -138,7 +138,7 @@ A real Android app, written for Android and not a website in a box. It has the s
 - **Look at pictures** and tell you what's in them
 - **Read files:** PDFs, text and code
 - **Look things up online** by itself, and show you the sources
-- **Make things:** documents, slides, tables, drawings and web pages. You find them back in your library
+- **Make things:** documents you can edit, checklists to tick off, slides, tables, drawings, and web pages with real photos from Wikipedia. You find them back in your library
 - **Run code** in a locked box, without internet or your files
 - **Work on a schedule,** like the news every morning at 8
 - **Use plugins** from Hugging Face, Cloudflare, MDN, Svelte and others, and skills you write yourself
@@ -226,6 +226,10 @@ Type `/` to see everything it can do. A few examples:
 **A browser next to your job.** Void opens the pages it makes, clicks through them like a person would, reads the errors and fixes them. You can look at your page on phone, tablet and computer size, and point at something to say what should change.
 
 **Files and pictures.** Drop them on the window: pictures, PDFs and any file with text. Most Starlight models can see pictures with a small extra download, and then Void also looks at screenshots of the pages it makes.
+
+**Git, GitHub and APIs.** Void commits with a good message, pushes, makes pull requests and solves issues. It can also call an API, like the one you're building. Keys stay in your computer's password store: the model only knows their names, and Void asks before anything is sent.
+
+**Settings made for building.** Models, permissions, your project, plugins and *About me*: a few lines about how you like to work, kept on your computer. Each job has a menu to pin, group, copy or archive it, and you see your project's files next to it.
 
 **Updates by itself.** Void checks every hour and gets the new version ready. You can turn that off under About Void.
 
