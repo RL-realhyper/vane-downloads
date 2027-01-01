@@ -55,7 +55,7 @@ This page only holds the finished apps, so you won't find their code here.
 
 ## Downloads
 
-**Luma 1.2.1**
+**Luma 1.3.0**
 
 | Your computer | Download |
 |---|---|
@@ -65,12 +65,12 @@ This page only holds the finished apps, so you won't find their code here.
 | **Ubuntu, Debian, Mint** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-x86_64.deb) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-arm64.deb) |
 | **Fedora** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-x86_64.rpm) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-arm64.rpm) |
 | **Other Linux** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-x86_64.tar.gz) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-arm64.tar.gz) |
-| **Android 8 or newer** | [Luma.apk](https://github.com/RL-realhyper/vane-downloads/raw/main/android/Luma.apk) |
+| **Android 6 or newer**, also Chromebooks | [Luma.apk](https://github.com/RL-realhyper/vane-downloads/raw/main/android/Luma.apk) |
 | **iPhone** | [Use the website](https://askluma.pages.dev/chat) |
 
 Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right one for you, for Luma and for Void.
 
-**Void 0.3.1**, with its own window
+**Void 0.4.0**, with its own window
 
 | Your computer | Download |
 |---|---|
@@ -81,7 +81,7 @@ Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right
 | **Fedora** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-x86_64.rpm) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-arm64.rpm) |
 | **Other Linux** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-x86_64.tar.gz) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-arm64.tar.gz) |
 
-**Void 0.3.1**, only for the terminal
+**Void 0.4.0**, only for the terminal
 
 | Your computer | Download |
 |---|---|
@@ -119,14 +119,15 @@ You don't need to install anything. Open [askluma.pages.dev/chat](https://asklum
 - **A built-in browser** next to your chat, for links and for the pages Luma makes for you
 - **Logging in is one click:** your own browser opens, you say yes, and you're in
 - **Starts with your computer**, if you want
-- **Updates by itself:** Luma tells you when there's a new version, and you press one button. Every update is signed, so nobody else can send you one
+- **Updates by itself:** Luma checks every hour, tells you when there's a new version, and you press one button. That works on Windows, macOS and Linux. Every update is signed, so nobody else can send you one. You can turn the checking off under Settings, About Luma
+- **Shows Luma your screen**, when you want: one picture of the window you choose
 - **Small:** a few MB
 
 ### Luma on Android
 
 <p align="center"><img src="pictures/luma-android.jpg" alt="Luma for Android: the start with four cards, an answer, and the menu" width="720"></p>
 
-It has its own design for phones, with the same account and the same chats. It also opens without internet. When there's a newer version, Luma tells you.
+A real Android app, written for Android and not a website in a box. It has the same account and the same chats, and they open without internet too. It fits phones, tablets and Chromebooks, on every Android from version 6 and with any kind of chip. Luma checks for updates every hour and gets them ready by itself. You can turn that off.
 
 ### What it can do
 
@@ -141,7 +142,7 @@ It has its own design for phones, with the same account and the same chats. It a
 - **Run code** in a locked box, without internet or your files
 - **Work on a schedule,** like the news every morning at 8
 - **Use plugins** from Hugging Face, Cloudflare, MDN, Svelte and others, and skills you write yourself
-- **Help with code**, with a copy button on every piece
+- **Help with code**, in colors and with a copy button on every piece. On the website and on your computer, Python and JavaScript run with one press
 - **Think longer** about hard questions, and show you how it got there
 - **Keep going while you type:** new messages wait in a list. You can change, move or remove them
 - **Never lose the thread:** in a long chat, Luma sums up the beginning by itself
@@ -167,8 +168,8 @@ It has its own design for phones, with the same account and the same chats. It a
 
 | Name | What it's for | Built on |
 |---|---|---|
-| **Starlight** | The best one. It thinks first and sees pictures. It uses 5 times as much as Prism, and there's only a little of it each day | Qwen 3.8 27B by Alibaba |
-| **Prism Max** | For the hardest questions. It thinks the longest and uses the same as Prism | gpt-oss 120B by OpenAI |
+| **Starlight** | The best one. It thinks first and sees pictures. It uses about 4 times as much as Prism for the same answer, and there's only a little of it each day | Qwen 3.8 27B by Alibaba |
+| **Prism Max** | For the hardest questions. It thinks the longest, and thinking counts too | gpt-oss 120B by OpenAI |
 | **Prism** | For hard questions. It uses your allowance faster | gpt-oss 120B by OpenAI |
 | **Prism Nano** | The one you normally talk to. Clever for its size, and it can see pictures | Gemma 4 26B by Google |
 | **Luma Instant** | Quick. It takes over when your usage is full | GLM 4.7 Flash by Z.ai |
@@ -222,6 +223,12 @@ Type `/` to see everything it can do. A few examples:
 | `/explore` | See which models fit your computer, and get one |
 | `/plugins` | Turn on plugins like Context7 or MDN, or add your own MCP server |
 
+**A browser next to your job.** Void opens the pages it makes, clicks through them like a person would, reads the errors and fixes them. You can look at your page on phone, tablet and computer size, and point at something to say what should change.
+
+**Files and pictures.** Drop them on the window: pictures, PDFs and any file with text. Most Starlight models can see pictures with a small extra download, and then Void also looks at screenshots of the pages it makes.
+
+**Updates by itself.** Void checks every hour and gets the new version ready. You can turn that off under About Void.
+
 For bigger jobs, Void writes a to-do list first, works through it, and reads its own work over before it says it's done.
 
 Void looks things up online when it isn't sure. It's told never to put your code in a search, and it asks before it opens an address that neither you nor a search gave it.
@@ -244,7 +251,7 @@ Our own line-up for Void. Type `/explore`, and Void shows which of them fit your
 | **Starlight Mini** | Small and made for coding agents | Ornith 9B by Ornith AI |
 | **Starlight Spark** | For computers with little memory | Qwen 3.5 4B by Alibaba |
 
-They take between 2.7 and 38.8 GB. We've tested Void with the two small ones, Mini and Spark, and not yet with the big ones.
+They take between 2.7 and 38.8 GB. Stardust, Starlight Flash and Starlight Nano only use a small part of themselves for each word, so they also run when they don't fit: Void keeps the busiest parts on your graphics card, more in memory, and reads the rest from your drive. That's slower, and a quick SSD helps a lot. Void puts models on the drive that has room. We've tested Void with the two small ones, Mini and Spark, and not yet with the big ones.
 
 ### You decide what it may do
 
@@ -277,11 +284,11 @@ AI models sometimes say something is fixed when it isn't. So Void doesn't take t
 
 ## Your Vane account
 
-One free account for Luma and Void. You can make it with GitHub or Hugging Face. We never ask for a phone number.
+One free account for Luma and Void. You can make it with GitHub, Hugging Face or a passkey, which is your fingerprint, face or PIN. We never ask for a phone number.
 
 When you sign up, you get **8 recovery codes**. Keep them somewhere safe. They open your saved chats on a new device. We can't send them to you again, because we never see them, but you can make new ones yourself. You can also open your chats on a new device by saying yes on one where they're already open.
 
-You can also set a password, and add an authenticator app as a second lock.
+You can also add a passkey or a password, and an authenticator app as a second lock.
 
 ## Your privacy
 
@@ -390,7 +397,7 @@ You can pick from 49 in the settings, or just write in yours. It's better at big
 <details>
 <summary><b>Does my code leave my computer with Void?</b></summary>
 <br>
-Not unless you say so. Void uses a model on your own computer. If you point it at a model somewhere else, it makes you confirm that first.
+Not unless you say so. Void uses a model on your own computer. To give a job a short name, it sends your first message to Luma Instant, without code, passwords, keys and email addresses it recognises, and never your files. Type `/names` to turn that off. If you point it at a model somewhere else, it makes you confirm that first.
 </details>
 
 <details>
@@ -402,7 +409,7 @@ Not here. This page is only for the finished apps.
 <details>
 <summary><b>How do I install Luma on Android?</b></summary>
 <br>
-Download [Luma.apk](https://github.com/RL-realhyper/vane-downloads/raw/main/android/Luma.apk) on your phone and open it. Android asks once if your browser may install apps. Luma tells you when there's a newer version. There's no app for the iPhone, but you can add the website to your Home Screen.
+Download [Luma.apk](https://github.com/RL-realhyper/vane-downloads/raw/main/android/Luma.apk) on your phone and open it. Android asks once if your browser may install apps. After that, Luma gets its updates by itself and tells you when one is ready. If you had an older Luma on your phone, log in once more. There's no app for the iPhone, but you can add the website to your Home Screen.
 </details>
 
 ## Problems and ideas

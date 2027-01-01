@@ -1,16 +1,16 @@
 {
-    "version": "0.3.1",
+    "version": "0.4.0",
     "description": "A coding agent for your terminal that works with models on your own computer",
     "homepage": "https://vanelabs.pages.dev",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RL-realhyper/vane-downloads/raw/void-0.3.1/windows/void-x64.exe#/void.exe",
-            "hash": "e480e8b44ffbc1c60256ce5398ef74c2924ac8a8c4cc6c0c43e1b96994d10b84"
+            "url": "https://github.com/RL-realhyper/vane-downloads/raw/void-0.4.0/windows/void-x64.exe#/void.exe",
+            "hash": "f99774de79577f85f2b676a718fca3c7b6fdc7e29ab3f4fc04dbec642bbe8b58"
         },
         "arm64": {
-            "url": "https://github.com/RL-realhyper/vane-downloads/raw/void-0.3.1/windows/void-arm64.exe#/void.exe",
-            "hash": "571b71e0d88c3800521832cfa1a18c705857a32f0cb610ae9723e99ea42d55f4"
+            "url": "https://github.com/RL-realhyper/vane-downloads/raw/void-0.4.0/windows/void-arm64.exe#/void.exe",
+            "hash": "dc5ac20cb342148b4f11a122e04e10edefdb56e6a6e9bca6848772ebf5280959"
         }
     },
     "bin": "void.exe",
