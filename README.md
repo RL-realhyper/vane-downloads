@@ -65,7 +65,7 @@ This page only holds the finished apps, so you won't find their code here.
 | **Ubuntu, Debian, Mint** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-x86_64.deb) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-arm64.deb) |
 | **Fedora** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-x86_64.rpm) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-arm64.rpm) |
 | **Other Linux** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-x86_64.tar.gz) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/luma-arm64.tar.gz) |
-| **Android 6 or newer**, also Chromebooks | [Luma.apk](https://github.com/RL-realhyper/vane-downloads/raw/main/android/Luma.apk) |
+| **Android 6 or newer**, also Chromebooks (1.3.1) | [Luma.apk](https://github.com/RL-realhyper/vane-downloads/raw/main/android/Luma.apk) |
 | **iPhone** | [Use the website](https://askluma.pages.dev/chat) |
 
 Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right one for you, for Luma and for Void.
