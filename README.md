@@ -70,7 +70,7 @@ This page only holds the finished apps, so you won't find their code here.
 
 Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right one for you, for Luma and for Void.
 
-**Void 0.6.0** for most Windows computers, **0.5.0** for the others, with its own window
+**Void 0.6.0** for most Windows computers, **0.5.0** for the others, with its own window. The others get the update soon; Vortex only works on Windows
 
 | Your computer | Download |
 |---|---|
