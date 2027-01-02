@@ -70,7 +70,7 @@ This page only holds the finished apps, so you won't find their code here.
 
 Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right one for you, for Luma and for Void.
 
-**Void 0.5.0**, with its own window
+**Void 0.6.0** for most Windows computers, **0.5.0** for the others, with its own window
 
 | Your computer | Download |
 |---|---|
@@ -230,6 +230,8 @@ Type `/` to see everything it can do. A few examples:
 **Git, GitHub and APIs.** Void commits with a good message, pushes, makes pull requests and solves issues. It can also call an API, like the one you're building. Keys stay in your computer's password store: the model only knows their names, and Void asks before anything is sent.
 
 **Settings made for building.** Models, permissions, your project, plugins and *About me*: a few lines about how you like to work, kept on your computer. Each job has a menu to pin, group, copy or archive it, and you see your project's files next to it.
+
+**Vortex, an early version.** In Void 0.6.0 on Windows (x86_64), Vortex can use your computer for you: say or type what you want, and he opens, clicks and types. He runs on your own computer, with a small model that makes mistakes, so watch what he does. Move your mouse or press **Esc** to stop him. He works best with a graphics card with 6 GB or more.
 
 **Updates by itself.** Void checks every hour and gets the new version ready. You can turn that off under About Void.
 
