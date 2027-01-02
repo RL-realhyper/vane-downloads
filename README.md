@@ -70,7 +70,7 @@ This page only holds the finished apps, so you won't find their code here.
 
 Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right one for you, for Luma and for Void.
 
-**Void 0.6.0** for most Windows computers, **0.5.0** for the others, with its own window. The others get the update soon; Vortex only works on Windows
+**Void 0.6.0**, with its own window
 
 | Your computer | Download |
 |---|---|
@@ -81,7 +81,7 @@ Not sure? [askluma.pages.dev/get](https://askluma.pages.dev/get) picks the right
 | **Fedora** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-x86_64.rpm) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-arm64.rpm) |
 | **Other Linux** | [x86_64](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-x86_64.tar.gz) · [ARM](https://github.com/RL-realhyper/vane-downloads/raw/main/linux/void-app-arm64.tar.gz) |
 
-**Void 0.5.0**, only for the terminal
+**Void 0.6.0**, only for the terminal
 
 | Your computer | Download |
 |---|---|
@@ -231,7 +231,7 @@ Type `/` to see everything it can do. A few examples:
 
 **Settings made for building.** Models, permissions, your project, plugins and *About me*: a few lines about how you like to work, kept on your computer. Each job has a menu to pin, group, copy or archive it, and you see your project's files next to it.
 
-**Vortex, an early version.** In Void 0.6.0 on Windows (x86_64), Vortex can use your computer for you: say or type what you want, and he opens, clicks and types. He runs on your own computer, with a small model that makes mistakes, so watch what he does. Move your mouse or press **Esc** to stop him. He works best with a graphics card with 6 GB or more.
+**Vortex, an early version.** In Void 0.6.0 on Windows, Vortex can use your computer for you: say or type what you want, and he opens, clicks and types. He runs on your own computer, with a small model that makes mistakes, so watch what he does. Move your mouse or press **Esc** to stop him. He works best with a graphics card with 6 GB or more.
 
 **Updates by itself.** Void checks every hour and gets the new version ready. You can turn that off under About Void.
 
